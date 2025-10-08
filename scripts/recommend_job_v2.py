@@ -1,6 +1,7 @@
 import argparse
 import sys
 from pathlib import Path
+sys.path.insert(0, str(Path(__file__).parent.parent / 'src'))
 from job_recommender_v2 import JobRecommendationSystemV2
 from loguru import logger
 
