@@ -1,0 +1,54 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Virtual Environment
+venv/
+env/
+ENV/
+
+# Embeddings ve Modeller
+*.pkl
+*.bin
+*.h5
+*.pth
+
+# Data dosyalari
+*.csv
+item_information.csv
+user_event_data.csv
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*.ipynb
+
+# Logs
+*.log
+job_recommender.log
+embeddings.log
+recommend_job.log
+recommend_job_v2.log
+manage_vector_db.log
+clean_vector_db.log
+vector_db_manager.log
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# FAISS vector database files
+faiss_job_index.bin
+faiss_metadata.pkl
+
+# Test files
+test.py
